@@ -4,7 +4,7 @@ This will be a list of the libraries and things used by the code in this repo. T
 
 1. [TypeScript](https://www.typescriptlang.org/) because restore is written in TypeScript.
 
-1. [Redux](http://redux.js.org/docs/introduction/index.html) is the most obvious. It is the basis for how the data will be stored that is retrieved and encapsulated as resource objects. 
+1. [Redux](http://redux.js.org/docs/introduction/index.html) is the most obvious. It is the basis for how the data will be stored that is retrieved and encapsulated as resource objects. There's also a great series of videos by the developer of Redux at [Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux).
 
 1. [reselect](https://github.com/reactjs/reselect) is used to define selectors which pull data out of the redux store. From its github page: "Reselect provides a function createSelector for creating memoized selectors. createSelector takes an array of input-selectors and a transform function as its arguments. If the Redux state tree is mutated in a way that causes the value of an input-selector to change, the selector will call its transform function with the values of the input-selectors as arguments and return the result. If the values of the input-selectors are the same as the previous call to the selector, it will return the previously computed value instead of calling the transform function."
 
