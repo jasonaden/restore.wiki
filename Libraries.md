@@ -16,4 +16,4 @@ This will be a list of the libraries and things used by the code in this repo. T
 
 1. [TypeDoc](http://typedoc.io/guides/doccomments.html) is used to generate documentation. As of this writing there doesn't appear to be much embedded documentation that would add to the generated docs. 
 
-1. [redux-thunk](https://github.com/gaearon/redux-thunk) is used to add functionality to vanilla Redux that allows us to interact with the Redux store using asynch actions. See 
+1. [redux-thunk](https://github.com/gaearon/redux-thunk) is used to add functionality to vanilla Redux that allows us to interact with the Redux store using asynch actions. See [thunk](https://github.com/jasonaden/restore/wiki/Glossary#thunk) for additional information about thunks. 
