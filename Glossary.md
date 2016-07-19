@@ -1,6 +1,11 @@
-This page will contain definitions for terms related to Restore
+This page will contain definitions of terms related to Restore.
 
-For basic Redux terms, see [Glossary](http://redux.js.org/docs/Glossary.html)
+For basic Redux terms, see [Glossary](http://redux.js.org/docs/Glossary.html). I would highly recommend using that glossary and also going through the series on Redux available at: 
+
+[Getting Started with Redux](https://egghead.io/courses/getting-started-with-redux)
+
+This is by given by the developer who created Redux and is an really well done introduction. Three of the videos near the near related to React Redux may appear not to apply to us because a lot of it relates to React. However, the concepts he talks about in there are in use in Restore. 
+
 
 ## CombineReducer
 
