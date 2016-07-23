@@ -2,6 +2,10 @@ This is a down-and-dirty list of things needed on the POC and Restore. Just a pl
 
 1. Get the POC and its tests working. (Jake) 
 
+1. Upgrade the POC to use typings ^1.0.4 to match to Restore. 
+
+1. Debug why the POC and Restore don't run on node 6.2.
+
 1. Get with Jason over the weekend (7/23/16 and 24) and get a turn over on everything he's done and exactly the next steps. Write up the next steps here. Also get briefed on the built process, any anticipate issues with it and getting testing to work. (David) 
 
 1. Finish the first draft of the design doc. (David and Jake) 
