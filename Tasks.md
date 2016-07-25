@@ -12,3 +12,5 @@ This is a down-and-dirty list of things needed on the POC and Restore. Just a pl
 
 1. Based on the design doc, work out and document the sequence of tasks to work on. 
 
+1. Move the Restore and macro POC to a Desk github account.
+
