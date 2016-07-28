@@ -6,11 +6,15 @@ This is a down-and-dirty list of things needed on the POC and Restore. Just a pl
 
 1. Debug why the POC and Restore don't run on node 6.2.
 
-1. Get with Jason over the weekend (7/23/16 and 24) and get a turn over on everything he's done and exactly the next steps. Write up the next steps here. Also get briefed on the built process, any anticipate issues with it and getting testing to work. (David) 
+1. DONE Get with Jason over the weekend (7/23/16 and 24) and get a turn over on everything he's done and exactly the next steps. 
+
+1. Identify the next steps to be done and write them up as needed.
+
+1. (Might be needed): Document the build process and any anticipate issues with it. (David) 
 
 1. Finish the first draft of the design doc. (David and Jake) 
 
 1. Based on the design doc, work out and document the sequence of tasks to work on. 
 
-1. Move the Restore and macro POC to a Desk github account.
+1. Move the Restore and macro POC to a Desk github account (rather than working in Jason's account). 
 
