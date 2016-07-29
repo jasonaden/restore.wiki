@@ -1,6 +1,6 @@
 This is information on the Restore repo. As of this writing (7/12/16), this is in-progress, but the intention is for the WIKI to to provide info and guidance about it.
 
-Restore contains code intended to replace DsResource in Desk agent V3. The idea is to build something that is simpler to maintain and use than DsResource that leverages technology that should improve performance such as the Redux store. A [DsResource Replacement Design Doc](https://docs.google.com/document/d/1wSxpmN2upnovRDFIxsQNpCCbfyww13s0npw71Y2VbXI/edit#) describes Restore's current design. 
+Restore contains code intended to replace DsResource in Desk agent V3. The idea is to build something that is simpler to maintain and use than DsResource that leverages technology that should improve performance such as the Redux store. A [DsResource Replacement Design Doc](https://docs.google.com/document/d/1wSxpmN2upnovRDFIxsQNpCCbfyww13s0npw71Y2VbXI/edit#) describes Restore's current design. There are also some UML docs for parts of the library: [Persistor Classes](https://www.gliffy.com/go/html5/10932693) and [Adapter Classes](https://www.gliffy.com/go/html5/10951159). 
 
 There are two other associated repo's: 
 
