@@ -14,4 +14,4 @@ There are two other associated repo's:
 
 Back to Restore, first is a [[Glossary]] of terms that apply. 
 
-Second, though perhaps it belongs in the glossary is a list of [[Libraries]]. That's a list of the libraries and tools used to build Restore which also most likely apply to associated POC.  
+Second, though perhaps it belongs in the glossary is a list of [[Libraries]]. That's a list of the libraries and tools used to build Restore which also most likely apply to the associated POC.  
